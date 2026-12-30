@@ -75,6 +75,7 @@ a:focus-visible { outline: 3px solid var(--moss); outline-offset: 4px; border-ra
 .contact .boot { position: absolute; top: 50%; right: max(6rem, calc(50% - 32rem)); width: auto; height: 34rem; transform: translateY(-50%) rotate(66deg); }
 .contact > div { position: relative; max-width: 75rem; margin: 0 auto; }
 .contact p { margin-top: 1rem; max-width: 36rem; text-wrap: balance; }
+.contact p span { display: block; }
 .contact .mail { font-size: clamp(1.25rem, 3.4vw, 1.9rem); font-weight: 700; }
 
 .foot { display: flex; flex-wrap: wrap; gap: .75rem 2rem; padding: 1.75rem var(--gutter); font-size: 1rem; }
