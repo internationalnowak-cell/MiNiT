@@ -73,12 +73,14 @@ a:focus-visible { outline: 3px solid var(--moss); outline-offset: 4px; border-ra
 .sample .headline { font-weight: 700; font-size: 1.35rem; line-height: 1.35; }
 .sample .source { color: var(--moss); }
 
-.contact { position: relative; overflow: hidden; background: var(--lime); padding: clamp(3rem, 7vw, 5.5rem) var(--gutter); }
-.contact .boot { position: absolute; top: 50%; right: max(6rem, calc(50% - 32rem)); width: auto; height: 34rem; transform: translateY(-50%) rotate(66deg); }
-.contact > div { position: relative; max-width: 75rem; margin: 0 auto; }
-.contact p { margin-top: 1rem; max-width: 36rem; text-wrap: balance; }
-.contact p span { display: block; }
+.contact { overflow: hidden; background: var(--lime); }
+.contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; align-items: center; padding: clamp(3rem, 6vw, 5rem) max(var(--gutter), calc(50% - 37.5rem)); }
+.contact .talk p { margin-top: 1rem; max-width: 36rem; text-wrap: balance; }
 .contact .mail { font-size: clamp(1.25rem, 3.4vw, 1.9rem); font-weight: 700; }
+/* The print and the words under its sole share one slope */
+.contact .print { justify-self: end; width: min(100%, 33rem); padding: 3.5rem 0 3rem; transform: rotate(-20deg); }
+.contact .print img { display: block; width: 100%; height: auto; }
+.contact .print p { margin: .6rem 0 0; text-align: center; font-size: clamp(1.15rem, 2vw, 1.6rem); font-weight: 700; white-space: nowrap; }
 
 .foot { display: flex; flex-wrap: wrap; gap: .75rem 2rem; padding: 1.75rem var(--gutter); font-size: 1rem; }
 .foot span { margin-right: auto; }
@@ -89,11 +91,10 @@ a:focus-visible { outline: 3px solid var(--moss); outline-offset: 4px; border-ra
 .text h2 { font-size: 1.3rem; margin-top: 2.5rem; }
 .text p { margin-top: .9rem; }
 
-@media (max-width: 70rem) { .contact .boot { height: 25rem; right: 7rem; } }
 @media (max-width: 52rem) {
   .hero, .story { grid-template-columns: minmax(0, 1fr); }
   .dial { max-width: 21rem; order: -1; }
-  .contact { padding-bottom: 15rem; }
-  .contact .boot { top: auto; bottom: -2rem; right: auto; left: 50%; height: 19rem; transform: translateX(-50%) rotate(66deg); }
+  .contact { grid-template-columns: minmax(0, 1fr); gap: 0; padding-bottom: 1.5rem; }
+  .contact .print { justify-self: center; width: min(88%, 24rem); padding: 4.5rem 0 3.5rem; }
 }
 @media (prefers-reduced-motion: reduce) { .dial .sweep { animation: none; } }
