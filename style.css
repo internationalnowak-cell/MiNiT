@@ -43,6 +43,9 @@ a:focus-visible { outline: 3px solid var(--moss); outline-offset: 4px; border-ra
 .hero h1 { font-size: clamp(2.4rem, 5.2vw, 4.5rem); line-height: 1.12; letter-spacing: -.02em; }
 .hero p { margin-top: 1.5rem; max-width: 32rem; font-size: 1.25rem; text-wrap: balance; }
 .hero p + p { margin-top: .75rem; }
+/* Time since the page was opened, in pencilled digits */
+.timer { display: block; width: min(100%, 22rem); height: auto; margin-top: 2rem; background: var(--ink); fill: #999; }
+@media (scripting: none) { .timer { display: none; } }
 .dial { display: block; width: 100%; max-width: 36rem; height: auto; justify-self: center; }
 .dial .face { fill: var(--disc); }
 /* The Irish flag, filling up with the minute, like the reading bar in the app */
