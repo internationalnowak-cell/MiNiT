@@ -97,6 +97,8 @@ a:focus-visible { outline: 3px solid var(--moss); outline-offset: 4px; border-ra
 .text h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; }
 .text h2 { font-size: 1.3rem; margin-top: 2.5rem; }
 .text p { margin-top: .9rem; }
+.text ol { margin: .9rem 0 0; padding-left: 1.5rem; }
+.text li + li { margin-top: .75rem; }
 
 @media (max-width: 52rem) {
   .hero, .story { grid-template-columns: minmax(0, 1fr); }
