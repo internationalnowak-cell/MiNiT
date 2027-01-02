@@ -47,6 +47,9 @@ a:focus-visible { outline: 3px solid var(--moss); outline-offset: 4px; border-ra
 .open { display: table; margin-top: 2rem; padding: .85rem 1.75rem; border: 2px solid var(--gold); border-radius: 10px; font-weight: 700; font-size: 1.25rem; line-height: 1.4; text-decoration: none; }
 .open:hover { background: var(--disc); }
 .open:focus-visible { border-radius: 10px; }
+.ways { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+.ways .open { margin-top: 0; }
+.hero .ways + .note { margin-top: 1rem; font-size: 1rem; color: var(--moss); }
 .dial { display: block; width: 100%; max-width: 36rem; height: auto; justify-self: center; }
 .dial .face { fill: var(--disc); }
 /* The Irish flag, filling up with the minute, like the reading bar in the app */
